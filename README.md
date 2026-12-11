@@ -10,7 +10,7 @@ published; see [License](#license).
 
 ## What it is
 
-Three Proxmox hosts (two live, one cold), a pair of TrueNAS boxes holding the data, and roughly forty
+Two Proxmox hosts (one live, one cold), a pair of TrueNAS boxes holding the data, and roughly forty
 LXC containers doing the work: file sync, media, DNS, documentation, a wiki, source control, a
 dashboard, an AI model server on two consumer GPUs. Everything that can be self-hosted is self-hosted.
 

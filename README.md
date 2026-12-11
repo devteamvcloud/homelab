@@ -15,7 +15,7 @@ LXC containers doing the work: file sync, media, DNS, documentation, a wiki, sou
 dashboard, an AI model server on two consumer GPUs. Everything that can be self-hosted is self-hosted.
 
 The point was never to stop paying for a subscription. The point was that the data, the failure modes
-and the recovery all belong to me, and none of them can be changed by someone else's pricing page.
+and the recovery all belong in-house, and none of them can be changed by someone else's pricing page.
 
 ## The rules that survived contact with reality
 
